@@ -54,7 +54,7 @@
     "question": "What grade is given for marks in the range 81 to 90?",
     "expected": "A, 9 grade points",
     "must_match": [
-      "\\bA\\b(?!\\+).{0,40}\\b9\\b|\\b9\\b.{0,40}\\bA\\b(?!\\+)|(grade|is|given|receives?)\\W+(an?\\s+)?\\W*A\\b(?!\\+|\\s+[a-z])"
+      "(?-i:\\bA\\b)(?!\\+).{0,40}\\b9\\b|\\b9\\b.{0,40}(?-i:\\bA\\b)(?!\\+)|(grade|is|given|receives?)\\W+(an?\\s+)?\\W*(?-i:A\\b)(?!\\+|\\s+[a-z])"
     ],
     "pages": [
       12

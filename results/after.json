@@ -86,7 +86,7 @@
     "expected": "A, 9 grade points",
     "answer": "B is given for marks in the range 81 to 90, with a grade point of 9. [page 11]",
     "refused": false,
-    "right": true,
+    "right": false,
     "source_page": 11,
     "pages_found": [
       12,
