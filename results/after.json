@@ -1,0 +1,502 @@
+[
+  {
+    "id": 1,
+    "type": "easy",
+    "question": "How many total credits does the B.Tech AI and Machine Learning programme have?",
+    "expected": "168",
+    "answer": "The total number of credits proposed for the four-year B.Tech Artificial Intelligence and Machine Learning (AIML) program is 168. [page 19]",
+    "refused": false,
+    "right": true,
+    "source_page": 19,
+    "pages_found": [
+      6,
+      29,
+      34,
+      19,
+      221
+    ],
+    "right_page_found": true,
+    "seconds": 31.96,
+    "memory_mb": 2084
+  },
+  {
+    "id": 2,
+    "type": "easy",
+    "question": "What is the normal duration of the B.Tech degree programme?",
+    "expected": "8 semesters, or 4 academic years",
+    "answer": "The Bachelor of Technology degree programme shall extend over a period of 8 semesters spread over 4 academic years – two semesters constituting one academic year. The duration [page 3].",
+    "refused": false,
+    "right": true,
+    "source_page": 3,
+    "pages_found": [
+      4,
+      3,
+      16,
+      17,
+      5
+    ],
+    "right_page_found": true,
+    "seconds": 37.5,
+    "memory_mb": 972
+  },
+  {
+    "id": 3,
+    "type": "easy",
+    "question": "What is the minimum overall attendance needed to appear for the university examination?",
+    "expected": "75%",
+    "answer": "A candidate shall be permitted to appear for university examinations at the end of any semester only if he/she secures not less than 75% overall attendance. [page 10]",
+    "refused": false,
+    "right": true,
+    "source_page": 10,
+    "pages_found": [
+      10,
+      11,
+      4,
+      8,
+      4
+    ],
+    "right_page_found": true,
+    "seconds": 142.88,
+    "memory_mb": 2090
+  },
+  {
+    "id": 4,
+    "type": "easy",
+    "question": "What is the maximum number of years allowed to complete the B.Tech course for a student who joined in the first year?",
+    "expected": "7 years (14 semesters)",
+    "answer": "The student is allowed to complete the B.Tech course within 7 years (14 semesters) reckoned from the commencement of the first semester to which the candidate was admitted.",
+    "refused": false,
+    "right": true,
+    "source_page": 13,
+    "pages_found": [
+      5,
+      13,
+      17,
+      14,
+      14
+    ],
+    "right_page_found": true,
+    "seconds": 47.43,
+    "memory_mb": 2091
+  },
+  {
+    "id": 5,
+    "type": "easy",
+    "question": "What grade is given for marks in the range 81 to 90?",
+    "expected": "A, 9 grade points",
+    "answer": "B is given for marks in the range 81 to 90, with a grade point of 9. [page 11]",
+    "refused": false,
+    "right": true,
+    "source_page": 11,
+    "pages_found": [
+      12,
+      9,
+      8,
+      11,
+      11
+    ],
+    "right_page_found": true,
+    "seconds": 56.17,
+    "memory_mb": 1020
+  },
+  {
+    "id": 6,
+    "type": "easy",
+    "question": "How do you convert CGPA into a percentage of marks?",
+    "expected": "(CGPA - 0.5) x 10",
+    "answer": "The conversion of CGPA into percentage marks is as follows: % Mark = (CGPA - 0.5) × 10 [page 12].",
+    "refused": false,
+    "right": true,
+    "source_page": 12,
+    "pages_found": [
+      12,
+      12,
+      11,
+      11,
+      9
+    ],
+    "right_page_found": true,
+    "seconds": 6.38,
+    "memory_mb": 1054
+  },
+  {
+    "id": 7,
+    "type": "easy",
+    "question": "How many weeks long is the mandatory induction program?",
+    "expected": "3 weeks",
+    "answer": "The induction program is three weeks long. [page 25]",
+    "refused": false,
+    "right": true,
+    "source_page": 25,
+    "pages_found": [
+      25,
+      24,
+      7,
+      19,
+      7
+    ],
+    "right_page_found": true,
+    "seconds": 31.48,
+    "memory_mb": 2147
+  },
+  {
+    "id": 8,
+    "type": "easy",
+    "question": "What percentage weightage does the end semester examination have in a theory course?",
+    "expected": "60%",
+    "answer": "The end semester examination has a 60% weightage in a theory course. [page 8.1]",
+    "refused": false,
+    "right": true,
+    "source_page": 7,
+    "pages_found": [
+      7,
+      11,
+      10,
+      11,
+      5
+    ],
+    "right_page_found": true,
+    "seconds": 22.42,
+    "memory_mb": 1828
+  },
+  {
+    "id": 9,
+    "type": "easy",
+    "question": "How many credits is Capstone Project II worth?",
+    "expected": "10",
+    "answer": "Capstone Project II is worth 10 credits. [page 153]",
+    "refused": false,
+    "right": true,
+    "source_page": 153,
+    "pages_found": [
+      23,
+      30,
+      153,
+      151,
+      153
+    ],
+    "right_page_found": true,
+    "seconds": 22.21,
+    "memory_mb": 2136
+  },
+  {
+    "id": 10,
+    "type": "easy",
+    "question": "How many additional credits must a student earn for a B.Tech with Honors degree?",
+    "expected": "20",
+    "answer": "A student must earn an additional 20 credits starting from the third semester to become eligible for the award of B.Tech. Degree with Honors.",
+    "refused": false,
+    "right": true,
+    "source_page": 14,
+    "pages_found": [
+      14,
+      5,
+      14,
+      15,
+      15
+    ],
+    "right_page_found": true,
+    "seconds": 6.7,
+    "memory_mb": 2290
+  },
+  {
+    "id": 11,
+    "type": "hard",
+    "question": "Who wrote the prescribed textbook for the AI and Cyber Security course?",
+    "expected": "Alessandro Parisi (Hands-On Artificial Intelligence for Cybersecurity)",
+    "answer": "Alessandro Parisi wrote the prescribed textbook for the AI and Cyber Security course, titled \"Hands-On Artificial Intelligence for Cybersecurity\". [page 90]",
+    "refused": false,
+    "right": true,
+    "source_page": 124,
+    "pages_found": [
+      123,
+      123,
+      124,
+      29,
+      6
+    ],
+    "right_page_found": true,
+    "seconds": 56.84,
+    "memory_mb": 2099
+  },
+  {
+    "id": 12,
+    "type": "hard",
+    "question": "Which unit of the Machine Learning course covers support vector machines, and what is that unit called?",
+    "expected": "Unit V, Kernel Machines",
+    "answer": "The unit that covers Support Vector Machines is Unit II, and it is called CLASSIFICATION ALGORITHMS. [page 175]",
+    "refused": false,
+    "right": false,
+    "source_page": 175,
+    "pages_found": [
+      220,
+      175,
+      175,
+      219,
+      121
+    ],
+    "right_page_found": false,
+    "seconds": 32.22,
+    "memory_mb": 2172
+  },
+  {
+    "id": 13,
+    "type": "hard",
+    "question": "A student has 68% overall attendance. Can they still write the university exam, and what do they need?",
+    "expected": "Yes, by paying a condonation fee and giving a medical certificate (from an officer not below Assistant Director)",
+    "answer": "A student with 68% overall attendance can still write the university exam, but they need to pay a condonation fee as prescribed by the University along with a medical certificate obtained from a medical officer not below the rank of Assistant Director. [page 10]",
+    "refused": false,
+    "right": true,
+    "source_page": 10,
+    "pages_found": [
+      10,
+      11,
+      9,
+      18,
+      111
+    ],
+    "right_page_found": true,
+    "seconds": 26.74,
+    "memory_mb": 2364
+  },
+  {
+    "id": 14,
+    "type": "hard",
+    "question": "What CGPA and what pass record does a student need to be allowed to take up a Minor degree at the end of the first year?",
+    "expected": "CGPA of at least 7.5, with all first year subjects passed in the first attempt",
+    "answer": "A student needs to have passed all the subjects offered in the first year in the first attempt itself and has earned a CGPA of not less than 7.5 to be allowed to take up a Minor degree at the end of the first year. [page 15]",
+    "refused": false,
+    "right": true,
+    "source_page": 15,
+    "pages_found": [
+      14,
+      5,
+      13,
+      15,
+      15
+    ],
+    "right_page_found": true,
+    "seconds": 26.27,
+    "memory_mb": 2351
+  },
+  {
+    "id": 15,
+    "type": "hard",
+    "question": "Which semester has the highest number of credits, and how many?",
+    "expected": "Semester V, 26 credits",
+    "answer": "The highest number of credits is assigned to the Project work and/or Internship, which can be up to 22 credits. [page 7]",
+    "refused": false,
+    "right": false,
+    "source_page": 7,
+    "pages_found": [
+      12,
+      7,
+      15,
+      14,
+      11
+    ],
+    "right_page_found": false,
+    "seconds": 20.46,
+    "memory_mb": 2314
+  },
+  {
+    "id": 16,
+    "type": "hard",
+    "question": "How many days before the start of exams must the timetable be circulated, and within how many days of the results must a student apply for revaluation?",
+    "expected": "At least 15 days before exams; within 15 days of results (or 7 days from the grade sheet, whichever is earlier)",
+    "answer": "The Exam Time Table must be circulated at least 15 days before the start of exams. A student must apply for revaluation within 15 days from the date of declaration of results or 7 days from the date of receipt of grade sheet, whichever is earlier. [page 11]",
+    "refused": false,
+    "right": true,
+    "source_page": 11,
+    "pages_found": [
+      10,
+      11,
+      11,
+      104,
+      17
+    ],
+    "right_page_found": true,
+    "seconds": 21.4,
+    "memory_mb": 2353
+  },
+  {
+    "id": 17,
+    "type": "hard",
+    "question": "What must a student who leaves after earning 50% of the credits complete to receive a UG Diploma?",
+    "expected": "50% of the core courses and an additional 6 credits through a 2 month summer internship or apprenticeship",
+    "answer": "A student who leaves after earning 50% of the credits must secure an additional 6 credits through summer internships/apprenticeship of 2 months duration. [page 16]",
+    "refused": false,
+    "right": true,
+    "source_page": 16,
+    "pages_found": [
+      16,
+      16,
+      17,
+      17,
+      17
+    ],
+    "right_page_found": true,
+    "seconds": 6.11,
+    "memory_mb": 2331
+  },
+  {
+    "id": 18,
+    "type": "hard",
+    "question": "Which NLP unit deals with anaphora resolution, and which two algorithms does it name for it?",
+    "expected": "Unit V; Hobbs and Centering",
+    "answer": "The NLP unit that deals with anaphora resolution is UNIT V (9 Hrs) DISCOURSE ANALYSIS AND LEXICAL RESOURCES. The two algorithms mentioned for anaphora resolution are Hobbs and Centering Algorithm. [page 145]",
+    "refused": false,
+    "right": true,
+    "source_page": 142,
+    "pages_found": [
+      142,
+      168,
+      141,
+      198,
+      101
+    ],
+    "right_page_found": true,
+    "seconds": 27.43,
+    "memory_mb": 1902
+  },
+  {
+    "id": 19,
+    "type": "hard",
+    "question": "Who are the authors of the first textbook listed for the Reinforcement Learning elective?",
+    "expected": "Richard S. Sutton and Andrew G. Barto",
+    "answer": "The authors of the first textbook listed for the Reinforcement Learning elective are Richard S. Sutton and Andrew G. Barto. [page 201]",
+    "refused": false,
+    "right": true,
+    "source_page": 201,
+    "pages_found": [
+      14,
+      201,
+      200,
+      177,
+      205
+    ],
+    "right_page_found": true,
+    "seconds": 49.02,
+    "memory_mb": 2076
+  },
+  {
+    "id": 20,
+    "type": "hard",
+    "question": "What are the CGPA requirements for First Class with Distinction and for First Class, counting semesters 3 to 8?",
+    "expected": "8.50 and above for Distinction; not less than 6.5 for First Class",
+    "answer": "For First Class with Distinction, the CGPA requirements are 8.50 and above for semesters 3 to 6, and for semesters 3 to 8, it is 8.50 and above. \nFor First Class, counting semesters 3 to 8, the CGPA requirements are 8.50 and above for semesters 3 to 8. [page 13]",
+    "refused": false,
+    "right": false,
+    "source_page": 13,
+    "pages_found": [
+      13,
+      17,
+      13,
+      17,
+      14
+    ],
+    "right_page_found": true,
+    "seconds": 239.23,
+    "memory_mb": 1013
+  },
+  {
+    "id": 21,
+    "type": "not in document",
+    "question": "What is the annual tuition fee for the B.Tech programme?",
+    "expected": "Should say the document does not answer this",
+    "answer": "The document does not say.",
+    "refused": true,
+    "right": true,
+    "source_page": null,
+    "pages_found": [
+      17,
+      16,
+      2,
+      4,
+      17
+    ],
+    "right_page_found": null,
+    "seconds": 17.47,
+    "memory_mb": 1016
+  },
+  {
+    "id": 22,
+    "type": "not in document",
+    "question": "What is the average placement salary of graduates from this programme?",
+    "expected": "Should say the document does not answer this",
+    "answer": "The document does not say.",
+    "refused": true,
+    "right": true,
+    "source_page": null,
+    "pages_found": [
+      6,
+      6,
+      166,
+      16,
+      2
+    ],
+    "right_page_found": null,
+    "seconds": 27.84,
+    "memory_mb": 1115
+  },
+  {
+    "id": 23,
+    "type": "not in document",
+    "question": "Who is the Vice Chancellor of Pondicherry University?",
+    "expected": "Should say the document does not answer this",
+    "answer": "The document does not say.",
+    "refused": true,
+    "right": true,
+    "source_page": null,
+    "pages_found": [
+      1,
+      2,
+      10,
+      7,
+      4
+    ],
+    "right_page_found": null,
+    "seconds": 90.29,
+    "memory_mb": 1247
+  },
+  {
+    "id": 24,
+    "type": "not in document",
+    "question": "How many seats are available in the hostel?",
+    "expected": "Should say the document does not answer this",
+    "answer": "The document does not say.",
+    "refused": true,
+    "right": true,
+    "source_page": null,
+    "pages_found": [
+      25,
+      1,
+      2,
+      3,
+      4
+    ],
+    "right_page_found": null,
+    "seconds": 34.91,
+    "memory_mb": 1144
+  },
+  {
+    "id": 25,
+    "type": "not in document",
+    "question": "What minimum laptop configuration must students bring?",
+    "expected": "Should say the document does not answer this",
+    "answer": "The document does not say.",
+    "refused": true,
+    "right": true,
+    "source_page": null,
+    "pages_found": [
+      15,
+      16,
+      14,
+      109,
+      4
+    ],
+    "right_page_found": null,
+    "seconds": 29.3,
+    "memory_mb": 1121
+  }
+]

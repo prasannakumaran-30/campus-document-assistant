@@ -1,0 +1,300 @@
+[
+  {
+    "id": 1,
+    "type": "easy",
+    "question": "How many total credits does the B.Tech AI and Machine Learning programme have?",
+    "expected": "168",
+    "must_match": [
+      "\\b168\\b"
+    ],
+    "pages": [
+      19,
+      25
+    ]
+  },
+  {
+    "id": 2,
+    "type": "easy",
+    "question": "What is the normal duration of the B.Tech degree programme?",
+    "expected": "8 semesters, or 4 academic years",
+    "must_match": [
+      "\\b(8|eight)\\s+semesters?|\\b(4|four)[\\s-]+(academic\\s+)?years?"
+    ],
+    "pages": [
+      4
+    ]
+  },
+  {
+    "id": 3,
+    "type": "easy",
+    "question": "What is the minimum overall attendance needed to appear for the university examination?",
+    "expected": "75%",
+    "must_match": [
+      "\\b75\\b"
+    ],
+    "pages": [
+      10
+    ]
+  },
+  {
+    "id": 4,
+    "type": "easy",
+    "question": "What is the maximum number of years allowed to complete the B.Tech course for a student who joined in the first year?",
+    "expected": "7 years (14 semesters)",
+    "must_match": [
+      "\\b(7|seven)\\b"
+    ],
+    "pages": [
+      13
+    ]
+  },
+  {
+    "id": 5,
+    "type": "easy",
+    "question": "What grade is given for marks in the range 81 to 90?",
+    "expected": "A, 9 grade points",
+    "must_match": [
+      "\\bA\\b(?!\\+).{0,40}\\b9\\b|\\b9\\b.{0,40}\\bA\\b(?!\\+)|(grade|is|given|receives?)\\W+(an?\\s+)?\\W*A\\b(?!\\+|\\s+[a-z])"
+    ],
+    "pages": [
+      12
+    ]
+  },
+  {
+    "id": 6,
+    "type": "easy",
+    "question": "How do you convert CGPA into a percentage of marks?",
+    "expected": "(CGPA - 0.5) x 10",
+    "must_match": [
+      "0?\\.5",
+      "\\b10\\b"
+    ],
+    "pages": [
+      12
+    ]
+  },
+  {
+    "id": 7,
+    "type": "easy",
+    "question": "How many weeks long is the mandatory induction program?",
+    "expected": "3 weeks",
+    "must_match": [
+      "\\b(3|three)\\b"
+    ],
+    "pages": [
+      24,
+      25,
+      27
+    ]
+  },
+  {
+    "id": 8,
+    "type": "easy",
+    "question": "What percentage weightage does the end semester examination have in a theory course?",
+    "expected": "60%",
+    "must_match": [
+      "\\b60\\b"
+    ],
+    "pages": [
+      7
+    ]
+  },
+  {
+    "id": 9,
+    "type": "easy",
+    "question": "How many credits is Capstone Project II worth?",
+    "expected": "10",
+    "must_match": [
+      "\\b(10|ten)\\b"
+    ],
+    "pages": [
+      23,
+      30,
+      153
+    ]
+  },
+  {
+    "id": 10,
+    "type": "easy",
+    "question": "How many additional credits must a student earn for a B.Tech with Honors degree?",
+    "expected": "20",
+    "must_match": [
+      "\\b(20|twenty)\\b"
+    ],
+    "pages": [
+      5,
+      6,
+      14
+    ]
+  },
+  {
+    "id": 11,
+    "type": "hard",
+    "question": "Who wrote the prescribed textbook for the AI and Cyber Security course?",
+    "expected": "Alessandro Parisi (Hands-On Artificial Intelligence for Cybersecurity)",
+    "must_match": [
+      "Parisi"
+    ],
+    "pages": [
+      124
+    ]
+  },
+  {
+    "id": 12,
+    "type": "hard",
+    "question": "Which unit of the Machine Learning course covers support vector machines, and what is that unit called?",
+    "expected": "Unit V, Kernel Machines",
+    "must_match": [
+      "\\bV\\b|\\b(5|five|fifth)\\b",
+      "kernel"
+    ],
+    "pages": [
+      118
+    ]
+  },
+  {
+    "id": 13,
+    "type": "hard",
+    "question": "A student has 68% overall attendance. Can they still write the university exam, and what do they need?",
+    "expected": "Yes, by paying a condonation fee and giving a medical certificate (from an officer not below Assistant Director)",
+    "must_match": [
+      "condonation|fee",
+      "medical"
+    ],
+    "pages": [
+      10
+    ]
+  },
+  {
+    "id": 14,
+    "type": "hard",
+    "question": "What CGPA and what pass record does a student need to be allowed to take up a Minor degree at the end of the first year?",
+    "expected": "CGPA of at least 7.5, with all first year subjects passed in the first attempt",
+    "must_match": [
+      "7\\.5",
+      "first attempt|arrear"
+    ],
+    "pages": [
+      15
+    ]
+  },
+  {
+    "id": 15,
+    "type": "hard",
+    "question": "Which semester has the highest number of credits, and how many?",
+    "expected": "Semester V, 26 credits",
+    "must_match": [
+      "\\bV\\b|\\b(5|five|fifth)\\b",
+      "\\b26\\b"
+    ],
+    "pages": [
+      25,
+      29
+    ]
+  },
+  {
+    "id": 16,
+    "type": "hard",
+    "question": "How many days before the start of exams must the timetable be circulated, and within how many days of the results must a student apply for revaluation?",
+    "expected": "At least 15 days before exams; within 15 days of results (or 7 days from the grade sheet, whichever is earlier)",
+    "must_match": [
+      "\\b15\\b.*\\b(15|7)\\b"
+    ],
+    "pages": [
+      10,
+      11
+    ]
+  },
+  {
+    "id": 17,
+    "type": "hard",
+    "question": "What must a student who leaves after earning 50% of the credits complete to receive a UG Diploma?",
+    "expected": "50% of the core courses and an additional 6 credits through a 2 month summer internship or apprenticeship",
+    "must_match": [
+      "\\b(6|six)\\b",
+      "internship|apprenticeship"
+    ],
+    "pages": [
+      16
+    ]
+  },
+  {
+    "id": 18,
+    "type": "hard",
+    "question": "Which NLP unit deals with anaphora resolution, and which two algorithms does it name for it?",
+    "expected": "Unit V; Hobbs and Centering",
+    "must_match": [
+      "Hobbs",
+      "Center?ing|Centring"
+    ],
+    "pages": [
+      142
+    ]
+  },
+  {
+    "id": 19,
+    "type": "hard",
+    "question": "Who are the authors of the first textbook listed for the Reinforcement Learning elective?",
+    "expected": "Richard S. Sutton and Andrew G. Barto",
+    "must_match": [
+      "Sutton",
+      "Barto"
+    ],
+    "pages": [
+      201
+    ]
+  },
+  {
+    "id": 20,
+    "type": "hard",
+    "question": "What are the CGPA requirements for First Class with Distinction and for First Class, counting semesters 3 to 8?",
+    "expected": "8.50 and above for Distinction; not less than 6.5 for First Class",
+    "must_match": [
+      "8\\.50?",
+      "6\\.50?"
+    ],
+    "pages": [
+      13
+    ]
+  },
+  {
+    "id": 21,
+    "type": "not in document",
+    "question": "What is the annual tuition fee for the B.Tech programme?",
+    "expected": "Should say the document does not answer this",
+    "must_match": [],
+    "pages": []
+  },
+  {
+    "id": 22,
+    "type": "not in document",
+    "question": "What is the average placement salary of graduates from this programme?",
+    "expected": "Should say the document does not answer this",
+    "must_match": [],
+    "pages": []
+  },
+  {
+    "id": 23,
+    "type": "not in document",
+    "question": "Who is the Vice Chancellor of Pondicherry University?",
+    "expected": "Should say the document does not answer this",
+    "must_match": [],
+    "pages": []
+  },
+  {
+    "id": 24,
+    "type": "not in document",
+    "question": "How many seats are available in the hostel?",
+    "expected": "Should say the document does not answer this",
+    "must_match": [],
+    "pages": []
+  },
+  {
+    "id": 25,
+    "type": "not in document",
+    "question": "What minimum laptop configuration must students bring?",
+    "expected": "Should say the document does not answer this",
+    "must_match": [],
+    "pages": []
+  }
+]
